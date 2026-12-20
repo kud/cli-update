@@ -37,14 +37,14 @@
     "access": "public"
   },
   "dependencies": {
-    "@kud/ink-ui": "0.47.0",
+    "@kud/ink-ui": "0.48.0",
     "ink": "8.0.0",
     "react": "19.3.1",
     "semver": "7.8.6"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
-    "@types/react": "19.3.3",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
     "@types/semver": "7.8.0",
     "tsup": "9.0.0",
     "typescript": "7.0.2",
