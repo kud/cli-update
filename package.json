@@ -37,7 +37,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@kud/ink-ui": "0.48.0",
+    "@kud/ink-ui": "0.50.1",
     "ink": "8.0.0",
     "react": "19.3.1",
     "semver": "7.8.6"
@@ -47,7 +47,7 @@
     "@types/react": "19.3.4",
     "@types/semver": "7.8.0",
     "tsup": "9.0.0",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitest": "5.1.2"
   }
 }
